@@ -1,19 +1,19 @@
-# 🔍 Customer Churn Prediction — Hybrid Ensemble ML Model
+# Customer Churn Prediction — Hybrid Ensemble ML Model
 ________________________________________________________________________________________________________________________________________________________________
-## 📌 Project Overview
+## Project Overview
 An end-to-end machine learning project that predicts customer churn for a telecommunications company using a hybrid ensemble model combining Random Forest and XGBoost, with SHAP-based Explainable AI to identify and interpret key churn drivers.
 
 This project demonstrates the full data science pipeline — from raw data ingestion and exploratory analysis through to model deployment and business insight generation — directly applicable to customer retention strategy in financial services and telecommunications.
 _________________________________________________________________________________________________________________________________________________________________
 
-## 🎯 Business Problem
+## Business Problem
 Approximately 1 in 4 customers (26.6%) were churning, representing significant revenue loss. The goal was to build a model that:
 - Accurately predicts which customers are likely to churn
 - Explains **why** they are likely to churn (not just that they will)
 - Generates actionable business recommendations to improve retention
 __________________________________________________________________________________________________________________________________________________________________
 
-## 🛠️ Tech Stack
+##  Tech Stack
 | Tool | Purpose |
 |---|---|
 | Python | Core programming language |
@@ -26,7 +26,7 @@ ________________________________________________________________________________
 | Jupyter Notebook | Development environment |
 __________________________________________________________________________________________________________________________________________________________________
 
-## 📁 Project Structure
+## Project Structure
 ```
 Customer_Churn_Prediction_Model/
 │
@@ -70,13 +70,13 @@ Customer_Churn_Prediction_Model/
 ```
 _______________________________________________________________________________________________________________________________________________________________
 
-## 📊 Dataset
+## Dataset
 - **Source:** IBM Telco Customer Churn Dataset (via Kaggle)
 - **Size:** 7,043 customers, 21 features
 - **Target:** Churn (Yes/No)
 - **Class Distribution:** 73.4% No Churn / 26.6% Churned
 __________________________________________________________________________________________________________________________________________________________________
-## 🔬 Methodology
+## Methodology
 
 ### 1. Data Cleaning & Preprocessing
 - Fixed TotalCharges column incorrectly typed as string — converted to float64
@@ -106,7 +106,7 @@ Applied SHAP (SHapley Additive exPlanations) to interpret model predictions:
 - Provides both global feature importance and individual prediction explanations
 ___________________________________________________________________________________________________________________________________________________________________
 
-## 📈 Results
+## Results
 
 | Metric | Score |
 |---|---|
@@ -119,7 +119,7 @@ A ROC-AUC of 0.82 indicates strong discriminative ability — the model is signi
 
 __________________________________________________________________________________________________________________________________________________________________
 
-## 💡 Key Business Insights from SHAP
+## Key Business Insights from SHAP
 
 1. **Contract type is the strongest churn signal** — Month-to-month customers are dramatically more likely to churn. Migrating customers to annual contracts is the single highest-impact retention strategy.
 2. **Tenure is critical** — The first 10 months are the highest-risk window. Early engagement programmes targeting new customers would significantly reduce churn.
@@ -129,7 +129,7 @@ ________________________________________________________________________________
 
 ___________________________________________________________________________________________________________________________________________________________________
 
-## 🔗 Relevance to Honours Research
+## Relevance to Honours Research
 This project directly parallels the methodology used in my honours research on **Ransomware Detection in Digital Banking Systems**, which applies the same hybrid ensemble approach (Random Forest + XGBoost) with SHAP-based Explainable AI — demonstrating the transferability of these techniques across both business analytics and cybersecurity domains.
 
 __________________________________________________________________________________________________________________________________________________________________
